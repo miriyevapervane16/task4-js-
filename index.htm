@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI</title>
+</head>
+<body>
+
+    <input type="number" id="weight" placeholder="Çəki">
+    <input type="number" id="height" placeholder="Boy">
+
+    <button onclick="go()">Hesabla</button>
+
+    <span id="res"></span>
+
+    <script>
+        let weight = document.getElementById("weight");
+        let height = document.getElementById("height");
+        let res = document.getElementById("res");
+
+        function go() {
+            let w = Number(weight.value);
+            let h = Number(height.value);
+
+            let bmi = w / (h * h);
+
+            if (bmi < 18.5) {
+                res.innerHTML = "Arıq";
+            }
+            else if (bmi < 25) {
+                res.innerHTML = "Normal";
+            }
+            else if (bmi < 29.9) {
+                res.innerHTML = "Artıq çəkili";
+            }
+            else {
+                res.innerHTML = "Piylənmə";
+            }
+        }
+    </script>
+
+</body>
+</html>

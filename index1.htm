@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fəsil</title>
+</head>
+<body>
+
+    <input type="number" id="month" placeholder="Ay">
+    <button onclick="go()">Tap</button>
+
+    <span id="res"></span>
+
+    <script>
+        let month = document.getElementById("month");
+        let res = document.getElementById("res");
+
+        function go() {
+            let a = Number(month.value);
+
+            if (a == 12 || a == 1 || a == 2) {
+                res.innerHTML = "Qış";
+            }
+            else if (a == 3 || a == 4 || a == 5) {
+                res.innerHTML = "Yaz";
+            }
+            else if (a == 6 || a == 7 || a == 8) {
+                res.innerHTML = "Yay";
+            }
+            else if (a == 9 || a == 10 || a == 11) {
+                res.innerHTML = "Payız";
+            }
+            else {
+                res.innerHTML = "Yanlış ay";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektrik Haqqı</title>
+</head>
+<body>
+    <input type="number" id="kwh" placeholder="kWh">
+    <button onclick="go()">Hesabla</button>
+    <span id="res"></span>
+    <script>
+        let kwh = document.getElementById("kwh");
+        let res = document.getElementById("res");
+
+        function go() {
+            let a = Number(kwh.value);
+            let total;
+
+            if (a <= 100) {
+                total = a * 0.1;
+            }
+            else if (a <= 200) {
+                total = (100 * 0.1) + ((a - 100) * 0.15);
+            }
+            else {
+                total = (100 * 0.1) + (100 * 0.15) + ((a - 200) * 0.2);
+            }
+            res.innerHTML = total + " manat";
+        }
+    </script>
+</body>
+</html>
